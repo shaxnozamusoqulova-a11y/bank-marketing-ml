@@ -1,8 +1,7 @@
 # Predicting Term-Deposit Subscription (Bank Marketing)
 
 Module: 6COSC017C Machine Learning and Data Analytics, CW1.
-Student ID: [YOUR ID]
-
+Student ID: 00017831
 ## Project
 Binary classification of whether a bank client subscribes to a term deposit.
 Models: Logistic Regression, Decision Tree, Random Forest (tuned with GridSearchCV).
@@ -44,4 +43,4 @@ docker run -p 8501:8501 bank-app
 ```
 
 ## Live app
-[paste your Streamlit Cloud link here]
+(https://bank-marketing-ml-g6err5swcfk8dg9xmm4qsb.streamlit.app/Model_Training)
