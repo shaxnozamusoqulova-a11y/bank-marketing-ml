@@ -9,7 +9,10 @@ for name in BEST_PARAMS:
     rows[name] = evaluate(train_best(name), X_test, y_test)
 res = pd.DataFrame(rows).T
 st.dataframe(res.round(3))
-st.bar_chart(res[["Precision", "Recall", "F1", "AUC"]])
+ax = res[["Precision", "Recall", "F1", "AUC"]].plot(kind="bar", figsize=(8, 4), rot=0)
+ax.set_ylim(0, 1)
+ax.set_ylabel("Score")
+st.pyplot(ax.figure)
 st.markdown("""
 **Reading the table:** accuracy is misleading with ~12% positives, so the final model is
 chosen mainly by F1 and AUC, with recall also considered because missing a likely
